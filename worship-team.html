@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HISONLY Worship Team</title>
+    <meta name="description"
+        content="Meet the HISONLY worship team - our leaders, multimedia team, singers, and musicians">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="worship-team.css">
+</head>
+
+<body>
+
+    <!-- Cross-App Navigation Bar -->
+    <div class="cross-nav-bar">
+        <div class="cross-nav-inner">
+            <span class="cross-nav-brand">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18V5l12-2v13" />
+                    <circle cx="6" cy="18" r="3" />
+                    <circle cx="18" cy="16" r="3" />
+                </svg>
+                HISONLY
+            </span>
+            <div class="cross-nav-links">
+                <a class="cross-nav-link active" href="worship-team.html">Team Page</a>
+                <a class="cross-nav-link" href="schedule-app.html">
+                    Schedule Hub
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <line x1="7" y1="17" x2="17" y2="7" />
+                        <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section with Team Photo -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">HISONLY Worship Team</h1>
+            <p class="hero-subtitle">United in Worship, Serving with Excellence</p>
+            <div class="hero-member-badge" id="teamMemberCount">– members</div>
+        </div>
+    </section>
+
+    <!-- Ministry Definition Section -->
+    <section class="definition-section">
+        <div class="container">
+            <h2 class="section-title">HISONLY Worship Ministry</h2>
+            <div class="definition-content">
+                <p class="definition-text">
+                    HISONLY is a worship ministry dedicated to creating an authentic atmosphere of worship
+                    where believers can encounter God's presence. Our mission is to lead the congregation
+                    into meaningful worship experiences through excellence in music, multimedia, and spiritual
+                    leadership. We are committed to serving with integrity, developing gifted individuals,
+                    and glorifying God through every aspect of our ministry.
+                </p>
+                <p class="definition-text">
+                    Our team comprises dedicated leaders, talented musicians, anointed singers, and skilled
+                    multimedia professionals who work together to facilitate worship services that honor God
+                    and edify the church body.
+                </p>
+            </div>
+            <button class="reveal-btn" id="revealLeadersBtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+                View Our Leadership Team
+            </button>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section class="leadership-section hidden" id="leadershipSection">
+        <div class="container">
+            <h2 class="section-title">Our Leadership</h2>
+            <p class="section-subtitle">Meet the visionaries guiding our worship ministry</p>
+
+            <div class="leadership-grid" id="leadershipGrid">
+                <!-- Leaders will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Categories Navigation -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Our Team</h2>
+            <div class="category-buttons">
+                <button class="category-btn active" data-category="all">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    All Members
+                </button>
+                <button class="category-btn" data-category="multimedia">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                        <line x1="7" y1="2" x2="7" y2="22"></line>
+                        <line x1="17" y1="2" x2="17" y2="22"></line>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <line x1="2" y1="7" x2="7" y2="7"></line>
+                        <line x1="2" y1="17" x2="7" y2="17"></line>
+                        <line x1="17" y1="17" x2="22" y2="17"></line>
+                        <line x1="17" y1="7" x2="22" y2="7"></line>
+                    </svg>
+                    Multimedia
+                </button>
+                <button class="category-btn" data-category="singers">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18V5l12-2v13"></path>
+                        <circle cx="6" cy="18" r="3"></circle>
+                        <circle cx="18" cy="16" r="3"></circle>
+                    </svg>
+                    Singers
+                </button>
+                <button class="category-btn" data-category="musicians">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18V5l12-2v13"></path>
+                        <circle cx="6" cy="18" r="3"></circle>
+                        <circle cx="18" cy="16" r="3"></circle>
+                    </svg>
+                    Musicians
+                </button>
+                <button class="category-btn" data-category="members">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                    </svg>
+                    Other
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Members Grid -->
+    <section class="team-section">
+        <div class="container">
+            <div class="team-grid" id="teamGrid">
+                <!-- Team members will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== UPCOMING SERVICES (from Schedule Hub) ====== -->
+    <section class="wt-upcoming-section">
+        <div class="container">
+            <div class="wt-section-header">
+                <div>
+                    <h2 class="section-title" style="margin-bottom:4px">Upcoming Services</h2>
+                    <p class="section-subtitle" style="margin-top:0">Live from the Schedule Hub</p>
+                </div>
+                <a class="wt-hub-link" href="schedule-app.html">
+                    Open Schedule Hub
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <line x1="7" y1="17" x2="17" y2="7" />
+                        <polyline points="7 7 17 7 17 17" />
+                    </svg>
+                </a>
+            </div>
+            <div class="wt-upcoming-grid" id="upcomingServicesGrid">
+                <!-- Populated by worship-team.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== RECENT SONGS (from Schedule Hub) ====== -->
+    <section class="wt-songs-section">
+        <div class="container">
+            <h2 class="section-title">Recent Song Submissions</h2>
+            <p class="section-subtitle">Songs submitted by the team for upcoming services</p>
+            <div class="wt-songs-grid" id="recentSongsGrid">
+                <!-- Populated by worship-team.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Member Detail Modal -->
+    <div class="modal" id="memberModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="worship-team.js"></script>
+</body>
+
+</html>
